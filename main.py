@@ -95,4 +95,4 @@ def main():
 if __name__ == "__main__":
     main()
 
-# Entry for the make.fun bounty: Cutest Cat Picture Showdown
+# Entry for the make.fun bounty: Cutest Cat Picture Showdown (final)
